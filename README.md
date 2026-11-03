@@ -1,6 +1,8 @@
 # URGE: Efficient Decentralized Multirobot Exploration Guided by Unknown Regions Under Limited Communication  
 
-**Note:** This is the official implementation of the multirobot autonomous exploration framework **URGE**. The source code will be released after being organized.
+**Note:** This is the official implementation of the multirobot autonomous exploration framework **URGE**. The source code will be released after being organized. 
+
+I'll open-source it once I find a job. Currently job hunting 🐶.
 
 **Project Page:** https://nku-mobfly-robotics.github.io/urge_webpage/
 
